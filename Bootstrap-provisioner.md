@@ -11,6 +11,7 @@
 1. Update hostname and ip using Unifi:
     - ip: 192.168.1.31
     - hostname: provisioner
+1. Create `tmp/1password-service-account-token-prod` using item `Service Account Auth Token: vgijssel-prod` from `vgijssel-prod` 1Password Vault.
 1. Run provision `SETUP_ENV=prod bazel run //provisioner:provision`
 
 ## Setup Teleport
@@ -28,10 +29,3 @@
 1. Copy the content of the `identity` file
 1. Remove the `identity` file
 1. Navigate to https://app.buildbuddy.io/settings/org/secrets and create `TELEPORT_BUILDBUDDY_IDENTITY` with the file content
-
-## Setup Telegraf
-
-1. Navigate to https://app.logz.io/#/dashboard/send-your-data/prometheus-sources/telegraf-sysmetrics
-1. Copy `outputs.http plug-in` section 
-1. On the provisioner create `/etc/telegraf/telegraf.d/logz_output.conf` with the copied content
-1. Run `systemctl restart telegraf`
