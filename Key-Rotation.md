@@ -1,5 +1,11 @@
 # BuildBuddy
-- Buildbuddy identity from Teleport server
+1. Login to provisioner
+2. Generate Teleport identity for buildbuddy for 90 days using:
+
+    ```
+    tctl auth sign -o identity --user buildbuddy --format file --ttl 2160h 
+    ```
+
 - vgijssel-dev / vgijssel-prod service account token 1Password
 
 # GitHub
