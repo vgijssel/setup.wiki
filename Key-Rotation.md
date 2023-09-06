@@ -1,10 +1,17 @@
-# BuildBuddy
+# Rotate BuildBuddy Teleport identity
 1. Login to provisioner
+    ```
+    tsh login --proxy=tele.vgijssel.nl --user teleport-admin --add-keys-to-agent=no
+    tsh ssh --add-keys-to-agent=no ubuntu@provisioner
+    ```
+
 2. Generate Teleport identity for buildbuddy for 90 days using:
 
     ```
-    tctl auth sign -o identity --user buildbuddy --format file --ttl 2160h 
+    sudo tctl auth sign -o identity --user buildbuddy --format file --ttl 2160h 
     ```
+
+3. Copy the contents into `op://vgijssel-dev/teleport_buildbuddy_identity` and `op://vgijssel-prod/teleport_buildbuddy_identity`
 
 - vgijssel-dev / vgijssel-prod service account token 1Password
 
