@@ -1,8 +1,8 @@
 # Rotate BuildBuddy Teleport identity
 1. Login to provisioner
     ```
-    tsh login --proxy=tele.vgijssel.nl --user teleport-admin --add-keys-to-agent=no
-    tsh ssh --add-keys-to-agent=no ubuntu@provisioner
+    bazel run //:tsh -- login --user teleport-admin
+    bazel run //:tsh -- ssh ubuntu@provisioner
     ```
 
 2. Generate Teleport identity for buildbuddy for 180 days using:
