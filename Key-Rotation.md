@@ -5,10 +5,10 @@
     tsh ssh --add-keys-to-agent=no ubuntu@provisioner
     ```
 
-2. Generate Teleport identity for buildbuddy for 90 days using:
+2. Generate Teleport identity for buildbuddy for 180 days using:
 
     ```
-    sudo tctl auth sign -o identity --user buildbuddy --format file --ttl 2160h 
+    sudo tctl auth sign -o identity --user buildbuddy --format file --ttl 4320h 
     ```
 
 3. Copy the contents into `op://vgijssel-dev/teleport_buildbuddy_identity` and `op://vgijssel-prod/teleport_buildbuddy_identity`
