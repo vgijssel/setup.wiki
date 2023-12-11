@@ -15,6 +15,12 @@
 
 - vgijssel-dev / vgijssel-prod service account token 1Password
 
+4. Remove the `identity` file 
+
+   ```
+   sudo rm identity
+   ```
+
 # GitHub
 - PULUMI_ACCESS_TOKEN GitHub actions for Pulumi
 - BUILDBUDDY_ORG_API_KEY for Provisioner environment for BuildBuddy stored as `GitHub Actions - Provisioner Environment`
